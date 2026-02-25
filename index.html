@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DSL Task 3 - Office Automation</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="shortcut icon" href="./Icon & Task/excel.png" type="image/x-icon">
+</head>
+<body>
+    <div class="container">
+        <h1>📊 Office Automation Simulation</h1>
+        <p class="subtitle">DSL Day 3 — Export course data to Excel using XLSX.js</p>
+        <button class="export-btn" onclick="exportToExcel()">⬇️ Export to Excel</button>
+        <table id="courseTable">
+            <thead>
+                <tr>
+                    <th>#</th><th>Course Name</th><th>Instructor</th><th>Category</th><th>Duration</th><th>Students</th>
+                </tr>
+            </thead>
+            <tbody id="tableBody"></tbody>
+        </table>
+    </div>
+    
+    <script src="./index.js"></script>
+</body>
+</html>
